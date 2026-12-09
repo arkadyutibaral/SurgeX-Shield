@@ -249,8 +249,8 @@
 
 <ol>
   <li>Aryaman Praharaj</li>
-  <li>Anshuman Praharaj</li>
-  <li>Ayushman Praharaj</li>
+  <li>Ansuman Panigrahi</li>
+  <li>Ayushman Dash</li>
   <li>Arkadyuti Baral</li>
 </ol>
 
