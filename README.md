@@ -3,7 +3,11 @@ SurgeX Shield — Smart Motor Health Detection System
 
 An IoT-based educational prototype for monitoring motor condition using an ESP32.
 
-«Project credit: Developed by Team SURGEX at Odisha University of Technology and Research (OUTR) for OUTR Hackfest 2026. This repository is a presentation and continuation copy maintained by the team; it does not claim sole authorship.»
+Project Credit
+
+Developed by Team SURGEX at Odisha University of Technology and Research (OUTR) for OUTR Hackfest 2026.
+
+This repository is maintained as a team project presentation and continuation copy. All original contributors are credited.
 
 🔗 Quick Links
 
