@@ -1,106 +1,279 @@
-# SurgeX-Shield
-SurgeX Shield — Smart Motor Health Detection System
 
-An IoT-based educational prototype for monitoring motor condition using an ESP32.
+<h1 align="center">SURGEX SHIELD</h1>
 
-Project Credit
+<h3 align="center">Smart Motor Health Detection System</h3>
 
-Developed by Team SURGEX at Odisha University of Technology and Research (OUTR) for OUTR Hackfest 2026.
+<p align="center">
+  An IoT-based educational prototype for monitoring motor condition using an ESP32.
+</p>
 
-This repository is maintained as a team project presentation and continuation copy. All original contributors are credited.
+<p align="center">
+  <strong>TEAM SURGEX | OUTR HACKFEST 2026</strong>
+</p>
 
-🔗 Quick Links
+<hr>
 
-- "Live Wokwi Simulation" (https://wokwi.com/projects/482685944805488641)
-- "Original Team SURGEX Repository" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System)
-- "Project Photograph" (https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/PROJECT%20PICTURE.jpeg)
-- "Circuit Diagram" (https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/simulation/SMART%20MOTOR%20HEALTH%20DETECTION%20SYSTEM%20CIRCUIT%20DIAGRAM%20-%20TEAM%20SURGEX.png)
+<h2>Project Credit</h2>
 
-📌 Project Overview
+<p>
+  Developed collaboratively by <strong>Team SURGEX</strong> at
+  <strong>Odisha University of Technology and Research (OUTR)</strong>
+  for OUTR Hackfest 2026.
+</p>
 
-SurgeX Shield demonstrates a low-cost motor-health monitoring concept. An ESP32 reads vibration and temperature inputs, accepts simulated current and speed values, and presents a condition/health indication through a display and alert components.
+<p>
+  This repository is maintained as a team project presentation and
+  continuation copy. All original contributors are credited.
+</p>
 
-The objective is to demonstrate how embedded systems and IoT concepts can be applied to basic motor-condition monitoring.
+<hr>
 
-⚙️ Key Features
+<h2>Quick Links</h2>
 
-- Vibration monitoring using an MPU6050 sensor.
-- Temperature monitoring using a DS18B20 sensor.
-- Potentiometer-based simulation of current and speed inputs.
-- OLED display for system status.
-- LED indicators for visual alerts.
-- Buzzer-based warning system.
-- Rule-based motor health/status indication.
-- Optional cloud-data integration using ThingSpeak.
+<ul>
+  <li>
+    <a href="https://wokwi.com/projects/482685944805488641">
+      Live Wokwi Simulation
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System">
+      Original Team SURGEX Repository
+    </a>
+  </li>
+  <li>
+    <a href="https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/PROJECT%20PICTURE.jpeg">
+      Project Photograph
+    </a>
+  </li>
+  <li>
+    <a href="https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/simulation/SMART%20MOTOR%20HEALTH%20DETECTION%20SYSTEM%20CIRCUIT%20DIAGRAM%20-%20TEAM%20SURGEX.png">
+      Circuit Diagram
+    </a>
+  </li>
+</ul>
 
-🧰 Hardware and Software
+<hr>
 
-Component| Purpose
-ESP32 Development Board| Main controller
-MPU6050| Vibration and motion measurement
-DS18B20| Temperature measurement
-Potentiometers| Simulated current and speed inputs
-OLED Display| Status output
-LEDs| Visual indication
-Buzzer| Audible alert
-Arduino IDE| Firmware development
-Wokwi| Circuit simulation
+<h2>Project Overview</h2>
 
-🖼️ Project Images
+<p>
+  SurgeX Shield demonstrates a low-cost motor-health monitoring concept.
+  An ESP32 reads vibration and temperature inputs, accepts simulated
+  current and speed values, and presents a condition/health indication
+  through a display and alert components.
+</p>
 
-Project Photograph
+<p>
+  The objective is to demonstrate how embedded systems and IoT concepts
+  can be applied to basic motor-condition monitoring.
+</p>
 
-"SurgeX Shield Project" (https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/PROJECT%20PICTURE.jpeg)
+<h2>Key Features</h2>
 
-Circuit Diagram
+<ul>
+  <li>Vibration monitoring using an MPU6050 sensor.</li>
+  <li>Temperature monitoring using a DS18B20 sensor.</li>
+  <li>Potentiometer-based simulation of current and speed inputs.</li>
+  <li>OLED display for system status.</li>
+  <li>LED indicators for visual alerts.</li>
+  <li>Buzzer-based warning system.</li>
+  <li>Rule-based motor health/status indication.</li>
+  <li>Optional cloud-data integration using ThingSpeak.</li>
+</ul>
 
-"SurgeX Shield Circuit Diagram" (https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/simulation/SMART%20MOTOR%20HEALTH%20DETECTION%20SYSTEM%20CIRCUIT%20DIAGRAM%20-%20TEAM%20SURGEX.png)
+<h2>Hardware and Software</h2>
 
-🚀 Live Simulation
+<table>
+  <thead>
+    <tr>
+      <th>Component</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ESP32 Development Board</td>
+      <td>Main controller</td>
+    </tr>
+    <tr>
+      <td>MPU6050</td>
+      <td>Vibration and motion measurement</td>
+    </tr>
+    <tr>
+      <td>DS18B20</td>
+      <td>Temperature measurement</td>
+    </tr>
+    <tr>
+      <td>Potentiometers</td>
+      <td>Simulated current and speed inputs</td>
+    </tr>
+    <tr>
+      <td>OLED Display</td>
+      <td>Status output</td>
+    </tr>
+    <tr>
+      <td>LEDs</td>
+      <td>Visual indication</td>
+    </tr>
+    <tr>
+      <td>Buzzer</td>
+      <td>Audible alert</td>
+    </tr>
+    <tr>
+      <td>Arduino IDE</td>
+      <td>Firmware development</td>
+    </tr>
+    <tr>
+      <td>Wokwi</td>
+      <td>Circuit simulation</td>
+    </tr>
+  </tbody>
+</table>
 
-Explore and test the project through Wokwi:
+<hr>
 
-"▶ RUN SURGEX SHIELD SIMULATION" (https://wokwi.com/projects/482685944805488641)
+<h2>Project Images</h2>
 
-You can inspect the circuit, run the simulation and vary the potentiometer inputs to observe changes in the system.
+<h3>Project Photograph</h3>
 
-📂 Source Code and Documentation
+<p align="center">
+  <a href="https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/PROJECT%20PICTURE.jpeg">
+    <img
+      src="https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/PROJECT%20PICTURE.jpeg"
+      alt="SurgeX Shield Project Photograph"
+      width="85%">
+  </a>
+</p>
 
-The original project files and documentation are available in the Team SURGEX source repository:
+<h3>Circuit Diagram</h3>
 
-- "ESP32 Firmware" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/smart_motor_health_CODE%20FOR%20ESP32.ino)
-- "Wokwi Simulation Sketch" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/sketch.ino)
-- "Circuit Configuration" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/diagram.json)
-- "Required Libraries" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/libraries.txt)
-- "Wokwi Project Configuration" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/wokwi-project.txt)
-- "Wiring Documentation" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/docs/wiring.md)
-- "MIT License" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/LICENSE)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/simulation/SMART%20MOTOR%20HEALTH%20DETECTION%20SYSTEM%20CIRCUIT%20DIAGRAM%20-%20TEAM%20SURGEX.png">
+    <img
+      src="https://raw.githubusercontent.com/aryaman762/Smart-Motor-Health-Detection-System/main/simulation/SMART%20MOTOR%20HEALTH%20DETECTION%20SYSTEM%20CIRCUIT%20DIAGRAM%20-%20TEAM%20SURGEX.png"
+      alt="SurgeX Shield Circuit Diagram"
+      width="85%">
+  </a>
+</p>
 
-⚠️ Prototype Limitations
+<hr>
 
-Current and RPM/speed are represented by potentiometer inputs in this prototype. They are not measured by dedicated current or RPM sensors.
+<h2>Live Simulation</h2>
 
-This project is an educational proof of concept, not a certified industrial protection system or a validated predictive-maintenance product. It should not be relied upon for safety-critical machinery.
+<p>
+  Explore and test the project through the Wokwi simulator.
+</p>
 
-👥 Team SURGEX
+<p align="center">
+  <a href="https://wokwi.com/projects/482685944805488641">
+    <strong>▶ OPEN SURGEX SHIELD SIMULATION</strong>
+  </a>
+</p>
 
-Odisha University of Technology and Research (OUTR)
+<p>
+  You can inspect the circuit, run the simulation and vary the
+  potentiometer inputs to observe changes in the system.
+</p>
 
-Project contributors:
+<hr>
 
-1. Aryaman Praharaj
-2. Anshuman Praharaj
-3. Ayushman Praharaj
-4. Arkadyuti Baral
+<h2>Source Code and Documentation</h2>
 
-This is a collaborative group project. All original contributors deserve appropriate recognition for their work.
+<p>
+  The original project files and documentation are available in the
+  Team SURGEX source repository:
+</p>
 
-📜 License
+<ul>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/smart_motor_health_CODE%20FOR%20ESP32.ino">
+      ESP32 Firmware
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/sketch.ino">
+      Wokwi Simulation Sketch
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/diagram.json">
+      Circuit Configuration
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/libraries.txt">
+      Required Libraries
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/simulation/wokwi-project.txt">
+      Wokwi Project Configuration
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/docs/wiring.md">
+      Wiring Documentation
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/LICENSE">
+      MIT License
+    </a>
+  </li>
+</ul>
 
-This project is distributed under the MIT License.
+<hr>
 
-Please retain the original copyright and permission notice from the "source LICENSE file" (https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/LICENSE).
+<h2>Prototype Limitations</h2>
 
----
+<p>
+  <strong>Important:</strong> Current and RPM/speed are represented by
+  potentiometer inputs in this prototype. They are not measured by
+  dedicated current or RPM sensors.
+</p>
 
-SURGEX SHIELD | TEAM SURGEX | OUTR HACKFEST 2026
+<p>
+  This project is an educational proof of concept, not a certified
+  industrial protection system or a validated predictive-maintenance
+  product. It should not be relied upon for safety-critical machinery.
+</p>
+
+<hr>
+
+<h2>Team SURGEX</h2>
+
+<p>
+  <strong>Odisha University of Technology and Research (OUTR)</strong>
+</p>
+
+<ol>
+  <li>Aryaman Praharaj</li>
+  <li>Anshuman Praharaj</li>
+  <li>Ayushman Praharaj</li>
+  <li>Arkadyuti Baral</li>
+</ol>
+
+<p>
+  This is a collaborative group project. All original contributors
+  deserve appropriate recognition for their work.
+</p>
+
+<hr>
+
+<h2>License</h2>
+
+<p>
+  This project is distributed under the <strong>MIT License</strong>.
+  Please retain the original copyright and permission notice from the
+  <a href="https://github.com/aryaman762/Smart-Motor-Health-Detection-System/blob/main/LICENSE">
+    original LICENSE file
+  </a>.
+</p>
+
+<hr>
+
+<p align="center">
+  <strong>SURGEX SHIELD</strong><br>
+  TEAM SURGEX | OUTR HACKFEST 2026
+</p>
